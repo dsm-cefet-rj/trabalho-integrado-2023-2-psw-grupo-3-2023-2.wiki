@@ -93,7 +93,7 @@ O projeto "Pizza pra Galera" busca abordar a lacuna de mercado por soluções al
 
 * Risco Financeiro: Os investimentos iniciais podem ser maiores do que o previsto, afetando o retorno do investimento. 
  
-## 8.Recursos Disponíveis 
+## 8. Recursos Disponíveis 
 
 * Equipe de Desenvolvimento e Tecnologia: Desenvolvedores, designers e especialistas em tecnologia são essenciais para criar e manter a plataforma online e o aplicativo móvel, garantindo que a experiência do usuário seja suave e funcional. 
 
