@@ -1,1 +1,1 @@
-Refinamento da Prototipagem
+![](https://im.ge/i/NPMTmP)
