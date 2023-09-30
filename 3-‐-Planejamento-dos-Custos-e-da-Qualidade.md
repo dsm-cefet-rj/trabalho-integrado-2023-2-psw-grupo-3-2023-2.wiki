@@ -25,3 +25,6 @@ Checagem do cronograma: a cada duas semanas será verificado se os andamentos do
 Registro de ocorrências: todos os possíveis problemas que poderão ocorrer tanto na etapa de testagem quanto na etapa de verificação de cronograma serão registrados com os possíveis responsáveis para que os gestores possam analisar e tomar as ações cabíveis.
 
 Análise de conformidades com a qualidade: serão verificados se o projeto está atendendo aos requisitos de funcionalidade e não funcionalidade exigidos pelo cliente. Além disso, serão analisados parâmetros que indicaram não conformidades com os padrões de qualidade estabelecidos.
+
+# Planejamento de Custos
+
