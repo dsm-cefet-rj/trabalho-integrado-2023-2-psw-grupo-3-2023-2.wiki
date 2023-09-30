@@ -30,8 +30,7 @@ O escopo macro do projeto "Pizza pra Galera" engloba o desenvolvimento de uma pl
 ## 4. Business Case Simplificado 
 
 O projeto "Pizza pra Galera" busca abordar a lacuna de mercado por soluções alimentares que atendam a grupos maiores de pessoas de maneira econômica e deliciosa. Ao oferecer pizzas com tamanhos e sabores ideias, a aplicação visa atrair clientes que desejam compartilhar refeições em eventos sociais e encontros e junto a parceiros tornar a entrega disponível para todo o Rio de Janeiro, permitindo que os clientes personalizarem seus pedidos, efetuem pagamentos online e acompanhem o progresso dos pedidos. Através de uma porcentagem nas transações, a aplicação busca gerar retorno financeiro, ao mesmo tempo em que contribui para a satisfação e fidelização dos clientes. Este projeto capitaliza a demanda por experiências gastronômicas diferenciadas, com um enfoque eficiente e inovador. 
-
-**Custo total: R9.663,00 **
+Além disso, o custo total do projeto foi avaliado em R$34.602,63. O detalhamento desses custos estará presente no Planejamento de Custos do projeto.
 
 ## 5. Cronograma de marcos resumidos 
 
