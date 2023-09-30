@@ -32,3 +32,4 @@ Análise de conformidades com a qualidade: serão verificados se o projeto está
 
 Para calcular o custo do projeto, foi levado em consideração que o custo da hora de um Desenvolvedor Júnior no Brasil, de acordo com a plataforma Talent.com, é de R$16,93. Dessa forma, considerando todo o escopo do projeto, obteve-se um custo total do projeto de R$34.602,63.
 
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/86680407/f350086a-449b-4fab-adc5-6e770f7b76b3)
