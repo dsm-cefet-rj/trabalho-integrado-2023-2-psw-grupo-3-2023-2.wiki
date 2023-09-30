@@ -30,5 +30,5 @@ Análise de conformidades com a qualidade: serão verificados se o projeto está
 
 ## Orçamento do Projeto
 
-Para calcular o custo do projeto, foi levado em consideração que o custo da hora de um Desenvolvedor Júnior no Brasil, de acordo com a plataforma Talent.com, é de R$16,93. Dessa forma, considerando todo o escopo do projeto, obtemos um custo total do projeto de R$34.602,63.
+Para calcular o custo do projeto, foi levado em consideração que o custo da hora de um Desenvolvedor Júnior no Brasil, de acordo com a plataforma Talent.com, é de R$16,93. Dessa forma, considerando todo o escopo do projeto, obteve-se um custo total do projeto de R$34.602,63.
 
