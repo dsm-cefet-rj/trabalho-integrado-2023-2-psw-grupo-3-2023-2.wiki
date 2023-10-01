@@ -3,9 +3,8 @@
 
 # Cronograma
 
-![Pizza pra Galera_page-0001](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/74ad296e-cdfa-466f-93af-d996c994c156)
-![Pizza pra Galera_page-0002](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/9eb20638-4a12-4fd5-b619-dccfb8f85891)
-![Pizza pra Galera_page-0003](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/95d1c716-7638-4324-b6e8-2bb64a70958e)
-![Pizza pra Galera_page-0004](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/9a7ae956-df07-48f3-9a00-ea38e8597736)
-![Pizza pra Galera_page-0005](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/7623e2a8-0223-4c4f-9fab-55021c534208)
-![Pizza pra Galera_page-0006](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/f6409c66-8d5f-441a-80d8-cee10a32722a)
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/86680407/f350086a-449b-4fab-adc5-6e770f7b76b3)
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/86680407/8bfd4b50-be3a-4d4c-8bff-280ccfd4ed81)
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/86680407/3bc2dbe6-b27f-4c41-bd05-7a097a085aad)
