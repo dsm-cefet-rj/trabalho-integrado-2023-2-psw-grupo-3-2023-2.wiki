@@ -49,14 +49,14 @@ Qualidade | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> 
 Comunicação | ☐ Frequência foi boa <p> ☐ Tipo de comunicação boa </p> ▣ O conteúdo foi útil
 Geral | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ Não atende as expectativas
 
-## Revisão de Produtos
+# Revisão de Produtos
 
-### Transferência de Produto do Projeto
+## Transferência de Produto do Projeto
 * **Implementação da funcionalidade de assinatura digital:** Desenvolvimento e integração de um sistema de assinatura digital que concede aos usuários acesso ao catálogo de livros mediante pagamento. Isso inclui a definição dos planos de assinatura, métodos de pagamento e interface de usuário para gerenciar as assinaturas.
 * **Perfil do usuário e histórico de leitura:** Desenvolvimento de perfis de usuário que armazenam informações sobre as preferências, histórico de leitura e atividades dos usuários na plataforma. Isso permite uma experiência personalizada e a criação de listas de leitura baseadas nos interesses específicos de cada usuário.
 * **Feedback e avaliações:** Incorporação de um sistema de avaliação e feedback onde os usuários podem deixar críticas, classificações e comentários sobre os livros lidos, permitindo que outros usuários tenham uma visão mais ampla antes de escolher um livro para ler.
 
-### Resumo das Recomendações de Ações Subsequentes
+## Resumo das Recomendações de Ações Subsequentes
 1. **Resolver os testes dos problemas listados nos testes manuais:**
 * Identificar e priorizar os problemas com base na gravidade e impacto.
 * Alocar recursos para a equipe de desenvolvimento corrigir os bugs identificados.
