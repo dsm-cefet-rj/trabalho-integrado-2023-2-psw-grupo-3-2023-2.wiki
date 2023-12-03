@@ -28,3 +28,23 @@ Esse Relatório de Encerramento do Projeto foi criado com os objetivos de:
 ## Desempenho do Cronograma
 ![GPTI - desempenho do cronagrama](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/60800704/d3ceab38-0d37-4aec-b7a5-09852b342412)
 
+## Desempenho de Qualidade
+
+Plano de Qualidade | Seguido pela Empresa/Equipe
+-- | --
+Acompanhamento semanal | SIM
+Verificação dos códigos | NÃO
+Checagem do cronograma | SIM
+Registro de ocorrências | SIM
+Análise de conformidades com a qualidade | NÃO
+
+## Satisfação do Cliente
+
+Tipo | Nível de Satisfação
+-- | --
+Orçamento | ☐ Dentro do Orçamento <p> ☐ Acima do Orçamento </p> ▣ Abaixo do orçamento 
+Cronograma | ☐ Dentro do Cronograma <p> ▣ Atrasado <p/> ☐ Antes do Previsto
+Escopo | ☐ O escopo atendeu  às necessidades <p> ▣ O escopo não atendeu às necessidades </p>
+Qualidade | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ Não atende as expectativas
+Comunicação | ☐ Frequência foi boa <p> ☐ Tipo de comunicação boa </p> ▣ O conteúdo foi útil
+Geral | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ Não atende as expectativas
