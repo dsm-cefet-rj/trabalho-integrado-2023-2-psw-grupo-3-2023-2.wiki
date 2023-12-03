@@ -78,3 +78,8 @@ Geral | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ 
 * Estabelecer um plano de manutenção regular para garantir o desempenho contínuo do software.
 * Implementar atualizações e melhorias com base no feedback dos usuários e nas necessidades do mercado.
 
+# Conclusão 
+
+Ao concluirmos este projeto de desenvolvimento web para a plataforma de pedidos online de uma pizzaria delivery, é possível reconhecer as conquistas alcançadas pela equipe de desenvolvimento, que demonstrou comprometimento e profissionalismo ao entregar sua parte dentro do prazo estipulado. A interface do usuário foi desenvolvida com excelência.
+
+Entretanto, é importante destacar que, infelizmente, foram enfrentados desafios no desenvolvimento do Back-End. Devido a diversas circunstâncias, grande parte do Back-End não pôde ser concluída dentro do prazo inicialmente estabelecido, que foi agendado para 5/12/2023. Essa lacuna representa uma falha crítica, uma vez que o Back-End desempenha um papel fundamental na funcionalidade software, comprometendo a capacidade do software de desempenhar suas funções básicas necessárias, impactando diretamente na eficiência operacional da pizzaria delivery.
