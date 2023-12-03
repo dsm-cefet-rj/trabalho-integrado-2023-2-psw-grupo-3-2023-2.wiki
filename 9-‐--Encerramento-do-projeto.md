@@ -57,24 +57,24 @@ Geral | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ 
 * **Feedback e avaliações:** Incorporação de um sistema de avaliação e feedback onde os usuários podem deixar críticas, classificações e comentários sobre os livros lidos, permitindo que outros usuários tenham uma visão mais ampla antes de escolher um livro para ler.
 
 ### Resumo das Recomendações de Ações Subsequentes
-**1. Resolver os testes dos problemas listados nos testes manuais:**
+1. **Resolver os testes dos problemas listados nos testes manuais:**
 * Identificar e priorizar os problemas com base na gravidade e impacto.
 * Alocar recursos para a equipe de desenvolvimento corrigir os bugs identificados.
 * Realizar testes adicionais para garantir que as correções tenham sido efetivas.
 * Atualizar a documentação do projeto para refletir as correções implementadas.
-**2. Verificar o Sistema de Segurança:**
+2. **Verificar o Sistema de Segurança:**
 * Realizar uma auditoria de segurança abrangente para identificar possíveis vulnerabilidades.
 * Implementar medidas de segurança adicionais, se necessário, como autenticação de dois fatores, criptografia aprimorada ou auditorias regulares de segurança.
 * Testar a robustez das medidas de segurança implementadas por meio de testes de penetração.
-**3. Adquirir um domínio e um servidor de hospedagem:**
+3. **Adquirir um domínio e um servidor de hospedagem:**
 * Pesquisar e selecionar um provedor de hospedagem confiável e compatível com as necessidades do software.
 * Registrar um domínio apropriado para o aplicativo ou plataforma online.
 * Configurar e testar o servidor de hospedagem para garantir que o software funcione corretamente.
-**4. Colocar o software funcionando no mercado:**
+4. **Colocar o software funcionando no mercado:**
 * Preparar uma estratégia de lançamento, incluindo campanhas de marketing e publicidade.
 * Disponibilizar o software de forma gradual, se for o caso, para um grupo seleto de usuários para feedback inicial.
 * Monitorar atentamente o lançamento para identificar e corrigir rapidamente problemas ou erros inesperados.
-**5. Realização de manutenção:**
+5. **Realização de manutenção:**
 * Estabelecer um plano de manutenção regular para garantir o desempenho contínuo do software.
 * Implementar atualizações e melhorias com base no feedback dos usuários e nas necessidades do mercado.
 
