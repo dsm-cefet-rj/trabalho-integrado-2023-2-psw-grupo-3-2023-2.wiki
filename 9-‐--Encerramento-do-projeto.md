@@ -54,8 +54,17 @@ Geral | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ 
 ## Gestão de Comunicação
 
 A comunicação entre a equipe de Gerência e a equipe de PSW enfrentou dificuldades por conta da falta de retorno do grupo de PSW em certas ocasiões.
-	Desta forma, passamos a estabelecer a comunicação também via WhatsApp, visando um contato mais próximo do grupo de PSW e que as atualizações de reporte semanal fossem feitas.
+
+Desta forma, passamos a estabelecer a comunicação também via WhatsApp, visando um contato mais próximo do grupo de PSW e que as atualizações de reporte semanal fossem feitas.
 As outras reuniões semanais foram realizadas junto ao Supervisor do Projeto (Diogo Silveira Mendonça), sinalizando a entrega de cada etapa proposta e possíveis problemas - estas ocorreram sem problemas.
+
+## Gestão de Contratos
+
+Vale sinalizar que nesse projeto, não houve uma gestão de contratos durante o seu desenvolvimento.
+
+## Gerenciamento de Riscos
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-3-2023-2/assets/86680407/f0b1a03f-8d3c-4b52-ad1c-84e7df9b8d1a)
 
 # Revisão de Produtos
 
