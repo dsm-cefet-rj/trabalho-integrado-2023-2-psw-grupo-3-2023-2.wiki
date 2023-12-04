@@ -49,6 +49,14 @@ Qualidade | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> 
 Comunicação | ☐ Frequência foi boa <p> ☐ Tipo de comunicação boa </p> ▣ O conteúdo foi útil
 Geral | ☐ Excedeu as Expectativas <p> ☐ Satisfaz as Expectativas </p> ▣ Não atende as expectativas
 
+# Encerramento do Projeto
+
+## Gestão de Comunicação
+
+A comunicação entre a equipe de Gerência e a equipe de PSW enfrentou dificuldades por conta da falta de retorno do grupo de PSW em certas ocasiões.
+	Desta forma, passamos a estabelecer a comunicação também via WhatsApp, visando um contato mais próximo do grupo de PSW e que as atualizações de reporte semanal fossem feitas.
+As outras reuniões semanais foram realizadas junto ao Supervisor do Projeto (Diogo Silveira Mendonça), sinalizando a entrega de cada etapa proposta e possíveis problemas - estas ocorreram sem problemas.
+
 # Revisão de Produtos
 
 ## Transferência de Produto do Projeto
